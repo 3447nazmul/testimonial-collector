@@ -1,5 +1,9 @@
 # testimonial-collector — measurements (2026-11-12)
 
+Re-verified 2026-11-17: BrightLocal Local Consumer Review Survey
+2026 re-confirmed as the current edition; the 28%-83% range stands.
+Tests 39/39 green.
+
 ## Tests
 
 - Suite: `tests/test_testimonial_collector.py`, 39 tests.
