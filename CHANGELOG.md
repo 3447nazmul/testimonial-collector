@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.0 — data re-verified 2026-11-17 (no code change)
+
+- BrightLocal Local Consumer Review Survey 2026 re-confirmed as the
+  current edition (1,002 US adults; 97% read reviews, 41% always;
+  45% used AI tools for local recommendations). The 28%-83%
+  expected-reviews range stands.
+- Tests re-run 2026-11-17: 39/39 green. No version bump.
+
 ## 0.1.0 — 2026-11-12
 
 First release.
